@@ -4,7 +4,6 @@
 |-|-|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/vpnclashfa-backup/SubConfigShuffler/10ium/Collector/mixed/cloudflare.txt.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/vpnclashfa-backup/MirrorMan/gheychiamoozesh.b64.yaml|
-|[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/10ium/base64-encoder/roosterkid/_V2RAY_RAW.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/10ium/HiN-VPN/subscription/source/base64/madshopx.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/money.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/firefoxmmx2.yaml|
@@ -16,6 +15,7 @@
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/itsyebekhe_PSG_trojan_cloudflare.txt.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/gheychiamoozesh.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/darkvpn/-clash.yaml|
+|[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/Pawdroid/Free-servers/sub.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/Epodonios/0000.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/Epodonios/00.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/base64-encoder/Epodonios/0000.yaml|
@@ -66,13 +66,13 @@
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/ainita.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/mfuu.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/amirparsaxs_xsfilternet.yaml|
+|[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/Pawdroid/Free-servers/sub.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/mfuu.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/itsyebekhe/_TR.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/HiN-VPN/subscription/source/base64/vpnbaz.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/HiN-VPN/subscription/source/base64/anty_filter.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/clash/mahsanet/test_sub.txt.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/vpnclashfa-backup/SubConfigShuffler/itsyebekhe_PSG_mix_cloudflare.txt.yaml|
-|[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/roosterkid/openproxylist/V2RAY_BASE64.txt.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet_mci_sub_2.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet_mci_sub_1.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/gheychiamoozesh.yaml|
@@ -323,7 +323,6 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/hamedp-71_Sub_Checker_Creator_final.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/hamedp-71_N_warp.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/hamedp-71_Clash_New.yaml|
-|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/hamedp-71/_Trojan_hp.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/hamedp-71/_Sub_Checker_Creator_final.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/hamedcode/port-based-v2ray-configs/sub/vmess.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/hamedcode/port-based-v2ray-configs/sub/vless.txt.yaml|
@@ -2478,7 +2477,6 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/hamedp-71_clash-m_k_z.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/hamedp-71_Trojan_hp.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/hamedp-71_N_warp.yaml|
-|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/hamedp-71/_Trojan_hp.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/hamedp-71/_Sub_Checker_Creator_final.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/hamedcode/port-based-v2ray-configs/sub/vmess.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/hamedcode/port-based-v2ray-configs/sub/vless.txt.yaml|
