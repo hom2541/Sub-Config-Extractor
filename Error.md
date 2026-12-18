@@ -4,6 +4,8 @@
 |-|-|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/vpnclashfa-backup/SubConfigShuffler/10ium/Collector/mixed/cloudflare.txt.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/vpnclashfa-backup/MirrorMan/gheychiamoozesh.b64.yaml|
+|[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet/_mtn_sub_4.yaml|
+|[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet/_mtn_sub_1.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/money.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/firefoxmmx2.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/amin_o__o_bitplatform.yaml|
@@ -101,7 +103,6 @@
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/itsyebekhe_TR.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/darkvpnapp_CloudflarePlus_proxy.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/Rayan-Config_H-III.yaml|
-|[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/10ium/base64-encoder/Surfboardv2ray/_ipv6.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/10ium/HiN-VPN/subscription/source/base64/vpnserverrr.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/10ium/HiN-VPN/subscription/source/base64/madshopx.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/10ium_V2ray_HiNVPN_mix_cloudflare.txt.yaml|
@@ -122,13 +123,12 @@
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet/fakehost_ws80.json.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/EternityAir.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.yml.yaml|
-|[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.yaml|
-|[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/10ium/base64-encoder/tristan-deng_MyNodes.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/10ium/base64-encoder/theGreatPeter_nodes.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/vpnclashfa-backup/SubConfigShuffler/rayan_proxy.txt.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/mahsanet_mci_sub_4.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/mahsanet_mci_sub_2.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/ainita.yaml|
+|[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/10ium/base64-encoder/Surfboardv2ray/_ipv6.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/10ium_fetcher_cloudflare.txt.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/tristan-deng_MyNodes.yaml|
 |[1]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/theGreatPeter_nodes.yaml|
@@ -277,6 +277,7 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/sub/splitted/ss.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/EternityAir.yml.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/EternityAir.txt.yaml|
+|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/SSAggregator/sub/sub_merge.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/liketolivefree/kobabi/sub_all.txt.yaml|
@@ -499,7 +500,6 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/HosseinKoofi/GO_V2rayCollector/mixed_iran.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/Hiddify/00000.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/Hiddify/-Lite.yaml|
-|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/HDYOU.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/GFW-knocker-multiple_config.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/FREE2CONFIG_Vless.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/F0rc3Run_XX.yaml|
@@ -942,7 +942,6 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/Rayan-Config_ALL.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/MrMohebi_under_1500ms.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/Mosifree_Vless.yaml|
-|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/HDYOU.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/F0rc3Run_XX.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/Barabama_v2rayshare.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/Barabama_nodefree.yaml|
@@ -1764,7 +1763,6 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/HosseinKoofi/GO_V2rayCollector/mixed_iran.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/Hiddify/00000.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/Hiddify/-Lite.yaml|
-|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/HDYOU.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/GFW-knocker-multiple_config.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/FREE2CONFIG_Vless.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/F0rc3Run_XX.yaml|
@@ -2652,7 +2650,6 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/HosseinKoofi/GO_V2rayCollector/mixed_iran.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/Hiddify/00000.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/Hiddify/-Lite.yaml|
-|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/HDYOU.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/GFW-knocker-multiple_config.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/FREE2CONFIG_Vless.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/F0rc3Run_XX.yaml|
@@ -3468,7 +3465,6 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/clash/HenryPorternew/sub/singbox.json.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/clash/HenryPorternew/sub/raw.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/clash/HenryPorternew/sub/base64.txt.yaml|
-|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/clash/HDYOU.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/clash/GFW-knocker-multiple_config.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/clash/F0rc3Run_XX.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/clash/F0rc3Run/F0rc3Run/vless.txt.yaml|
