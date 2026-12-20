@@ -8,6 +8,7 @@
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/firefoxmmx2.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/surfboard/amin_o__o_bitplatform.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/lagzian_meta.yaml|
+|[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/Pawdroid/Free-servers/sub.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/Epodonios.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/10ium/base64-encoder/Epodonios/0000.yaml|
 |[4]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/itsyebekhe_PSG_trojan_cloudflare.txt.yaml|
@@ -55,6 +56,7 @@
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mfuu.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet_mtn_sub_1.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet_mci_sub_3.yaml|
+|[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet/_mtn_sub_2.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/MahsaNetConfigTopic.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/10ium/base64-encoder/MahsaNetConfigTopic.yaml|
 |[3]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/10ium/HiN-VPN/subscription/source/base64/madshopx.yaml|
@@ -70,8 +72,7 @@
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/vpnclashfa-backup/SubConfigShuffler/itsyebekhe_PSG_mix_cloudflare.txt.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet_mci_sub_2.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet_mci_sub_1.yaml|
-|[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.yml.yaml|
-|[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.yaml|
+|[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahsanet/_mci_sub_2.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/gheychiamoozesh.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/firefoxmmx2.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/10ium/HiN-VPN/subscription/source/base64/vpnbaz.yaml|
@@ -100,7 +101,6 @@
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/itsyebekhe_TR.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/darkvpnapp_CloudflarePlus_proxy.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/Rayan-Config_H-III.yaml|
-|[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/ss/Pawdroid/Free-servers/sub.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/10ium_V2ray_HiNVPN_mix_cloudflare.txt.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/firefoxmmx2.yaml|
 |[2]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/amin_o__o_bitplatform.yaml|
@@ -273,6 +273,8 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/sub/splitted/ss.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/EternityAir.yml.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/EternityAir.txt.yaml|
+|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.yml.yaml|
+|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/ShadowsocksAggregator/Eternity.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/mahdibland/SSAggregator/sub/sub_merge.txt.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/v2ray/liketolivefree/kobabi/sub_all.txt.yaml|
@@ -2722,6 +2724,7 @@
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/base64-encoder/shabane/_vmess.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/base64-encoder/robin_nscl_ir.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/base64-encoder/ndsphonemy/_hys-tuic.yaml|
+|[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/base64-encoder/ndsphonemy/_default.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/base64-encoder/liketolivefree_sub.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/base64-encoder/ivuxy_tech.yaml|
 |[0]|https://github.com/hom2541/Sub-Config-Extractor/blob/main/output_configs/mixed/10ium/base64-encoder/iPsycho1_iPsycho_Test-Config.yaml|
